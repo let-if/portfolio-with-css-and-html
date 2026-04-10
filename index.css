@@ -1,0 +1,338 @@
+body {
+    margin: 0;
+     /* so black sidebar stands out */
+    font-family: Arial, sans-serif;
+}
+
+.div1 {
+    background-color: black;
+    position: fixed;
+    height: 800px;
+    width: 350px;
+    margin: 0;
+    padding: 20px;
+    overflow-y: auto;
+    color: white;
+}
+
+.h21 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.div2 {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+html {
+  scroll-behavior: smooth;
+}
+.div2 a {
+    font-size: 32px; /* bigger icons */
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.instagram { color: #E1306C; }
+.telegram  { color: #0088cc; }
+.linkedin  { color: #0A66C2; }
+.facebook  { color: #1877F2; }
+
+.div2 a:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+.div3{
+padding-top: 20px;
+display: flex;
+flex-direction: column;
+
+}
+.all{
+    color: white;
+    padding-left: 10px;
+    transition: 0.3s;
+}
+.all:hover {
+  color: #00aaff;
+  transform: translateX(5px);
+}
+.div{
+    display: flex;
+    flex-direction: row;
+   gap: 20px;
+}
+.div4{
+    background-color:white;
+  height: 800px;
+  margin-left: 400px; 
+    background: linear-gradient(to right, #f8f9ff, #eef1ff);
+}
+.a{
+     text-decoration: none;
+}
+.div5{
+    height: 400px;
+    background-image: url(images/photo.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.div6{
+padding-top: 20px;
+}
+.span{
+ font-weight: normal;   /* removes bold */
+  font-size: inherit;    /* keeps same size as parent or body */
+  color: inherit;        /* inherits text color */
+  margin: 0;   
+}
+.div7{
+    display: flex;
+    flex-direction: row;
+    gap: 200px;
+    padding-left: 50px;
+}
+ .progress-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: Arial, sans-serif;
+    }
+
+    .progress-number {
+      color: blue;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .progress-bar {
+      width: 200px;
+      height: 20px;
+      background-color: #eee;
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+    }
+
+ .progress-fill {
+      height: 100%;
+      width: 100%; /* percentage value */
+      background-color: green;
+    }
+ .progress-filll {
+      height: 100%;
+      width: 90%; /* percentage value */
+      background-color: green;
+    }
+    .progress-fillll {
+      height: 100%;
+      width: 60%; /* percentage value */
+      background-color: green;
+    }
+    
+ .progress-fil {
+      height: 100%;
+      width: 85%; /* percentage value */
+      background-color: green;
+    }
+     .progress-fi {
+      height: 100%;
+      width: 70%; /* percentage value */
+      background-color: green;
+    }
+      .progress-f {
+      height: 100%;
+      width: 50%; /* percentage value */
+      background-color: green;
+    }
+    .div8{
+        display: flex;
+        flex-direction: row;
+        gap: 150px;
+        padding-left: 50px;
+    }
+    .div9{
+         scroll-snap-type: x mandatory;
+        display: flex;              /* Arrange children in a row */
+      overflow-x: auto; 
+      scrollbar-width: none;          /* Enable horizontal scrolling */
+      gap: 20px;                  /* Space between items */
+      padding: 10px;
+      /* border: 2px solid #ccc; */
+                 /* Limit width so scrolling is visible */
+      white-space: nowrap; 
+      padding-left: 50px;
+      background-color: #f1f0f7;
+    }
+    .div10{
+        flex: 0 0 auto;             /* Prevent shrinking, keep items side by side */
+      width: 200px;
+      height: 300px;
+     background-color:white;
+      display: flex;
+      flex-direction: column;
+      gap: 0px;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      border-radius: 8px;
+       transition: 0.3s;
+       animation: fadeUp 0.6s ease;
+
+    }
+    @keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.div10 h1 {
+  color: #007BFF;
+  font-size: 22px;
+}
+    .div10:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+    .div10 p{
+        margin: 0;
+    }
+    .d{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+         scroll-snap-align: start;
+    }
+    .h3{
+        text-align: center;
+    }
+.im {
+  width: 90px;              /* a bit larger */
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;        /* fills circle properly */
+  object-position: center;  /* IMPORTANT: centers face/image */
+  border: 2px solid #333;
+
+  display: block;
+  margin: 10px auto 0 auto; /* center horizontally */
+}
+
+    .div11{
+        display: flex;
+        flex-direction: row;
+        gap: 100px;
+        padding-left: 50px;
+    }
+      .contact-icons {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      font-size: 20px;
+     
+    }
+    .contact-icons i {
+      margin-right: 8px;
+      color: #007BFF; /* blue accent */
+    }
+.div13{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 500px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    width: 400px;
+    padding-left: 50px;
+}
+.div12{
+     height: 500px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    width: 400px;
+    padding-left: 0px;
+    padding-top: 100px;
+}
+    .div14{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.input{
+    height: 50px;
+    width: 150px;
+}
+.inputt{
+    height: 200px;
+    width: 300px;
+}
+.button{
+    width: 200px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    background-color: #007BFF;
+    margin-left: 100px;
+    border-radius: 30px ;
+    margin-top: 10px;
+    border: solid white;
+     transition: 0.3s;
+}
+.button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+    .text span {
+      opacity: 0;
+      animation: fadeIn 0.5s forwards;
+    }
+
+.A{
+    color: white;
+    padding-left: 50px;
+    padding-top: 200px;
+}
+/* .signature {
+  margin-top: 10px;
+  text-align: right;
+  font-family: "Brush Script MT", cursive;
+  font-size: 18px;
+  color: #333;
+} */
+ :root {
+  --signature-color:#e63946; /* change this anytime */
+}
+
+.signature {
+  margin-top: 10px;
+  text-align: right;
+  font-family: "Brush Script MT", cursive;
+  font-size: 18px;
+  color: var(--signature-color);
+}
+h1 {
+  position: relative;
+  display: inline-block;
+}
+h1::after {
+  content: "";
+  width: 50%;
+  height: 3px;
+  background: #007BFF;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+}
+.imgg {
+  width: 60px;        /* small width */
+  height: 60px;       /* same as width = perfect circle */
+  border-radius: 50%; /* makes it circular */
+  object-fit: cover;  /* prevents stretching */
+  border: 2px solid #ccc; /* optional border */
+}
